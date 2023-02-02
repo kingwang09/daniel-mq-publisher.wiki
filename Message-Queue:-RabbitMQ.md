@@ -7,3 +7,17 @@ http://localhost:15672
 - guest/guest
 - spring-boot에서 사용할 사용할 계정 추가가 필요하다.
 
+# 2) Spring Boot
+## application.yaml 설정
+- spring.rabbitmq.host
+- spring.rabbitmq.port
+- spring.rabbitmq.username
+- spring.rabbitmq.password
+
+## Configuration 설정: RabbitMQConfig 참조
+- Queue Bean 등록
+- DirectExchange Bean 등록
+- Binding: Queue & DirectExchange & routingKey 연결
+- ConnectionFactory
+- RabbitTemplate
+
